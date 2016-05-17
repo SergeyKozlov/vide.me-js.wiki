@@ -1,11 +1,6 @@
 [[Category:API]]
 [[ru:API_All]]
 [[en:API_All]]
-[[en:API_All]]
-[[en:API_All]]
-[[en:API_All]]
-[[en:API_All]]
-[[en:API_All]]
 
 
 == Files ==
