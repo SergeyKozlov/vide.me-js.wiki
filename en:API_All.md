@@ -19,6 +19,19 @@ https://api.vide.me/file/inbox/
 === Sent: ===
 
 https://api.vide.me/file/sent/
+if (!empty($_GET['spring'])) {
+    // Убрать всё лишнее
+    $userId = $welcome->cbSpringToUserId([$welcome->spring => $_GET['spring']]);
+} else {
+    echo "-----> Param spring empty";
+    header('Location: https://vide.me/VictorLustig.html');
+}
+
+if (!empty($_GET['list'])) {
+    $userId['listid'] = $welcome->cbListToListId(['list' => $_GET['list'],
+        'userid' => $userId
+    ]);
+}
 
 
 <pre>
@@ -67,7 +80,7 @@ https://api.vide.me/file/spring/?spring=JulianoFerreira
 curl -i https://api.vide.me/file/spring/?spring=JulianoFerreira
 </pre>
 
-=== Show property Spring (Beta) ===
+=== TODO Show property Spring (*Beta*) ===
 
 https://api.vide.me/file/spring/info/?spring=JulianoFerreira
 
