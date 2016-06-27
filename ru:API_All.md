@@ -1,6 +1,6 @@
 [[Category:API]]
-[[en:API_All]]
 
+[[en:API_All]]
 
 ## Файлы ##
 
