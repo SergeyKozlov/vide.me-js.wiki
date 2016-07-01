@@ -8,13 +8,11 @@
 
 https://api.vide.me/file/inbox/
 
-
 <pre>
 curl -i -X POST \
 -b "vide_nad=d015f4c3e5565fea88e8a409183bcd41" \
 https://api.vide.me/file/inbox/
 </pre>
-
 
 === Sent: ===
 
