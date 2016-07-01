@@ -14,23 +14,9 @@ curl -i -X POST \
 https://api.vide.me/file/inbox/
 </pre>
 
-=== Sent: ===
+### Sent: ###
 
 https://api.vide.me/file/sent/
-if (!empty($_GET['spring'])) {
-    // Убрать всё лишнее
-    $userId = $welcome->cbSpringToUserId([$welcome->spring => $_GET['spring']]);
-} else {
-    echo "-----> Param spring empty";
-    header('Location: https://vide.me/VictorLustig.html');
-}
-
-if (!empty($_GET['list'])) {
-    $userId['listid'] = $welcome->cbListToListId(['list' => $_GET['list'],
-        'userid' => $userId
-    ]);
-}
-
 
 <pre>
 curl -i -X POST \
@@ -38,8 +24,7 @@ curl -i -X POST \
 https://api.vide.me/file/sent/
 </pre>
 
-
-=== My files ===
+### My files ###
 
 https://api.vide.me/file/my/
 
@@ -49,7 +34,7 @@ curl -i -X POST \
 https://api.vide.me/file/my/
 </pre>
 
-=== Show my Spring ===
+### Show my Spring ###
 
 https://api.vide.me/file/myspring/
 
@@ -59,7 +44,7 @@ curl -i -X POST \
 https://api.vide.me/file/myspring/
 </pre>
 
-=== File information ===
+### File information ###
 
 https://api.vide.me/file/info/?file=26ecba3b117ed974
 
@@ -68,9 +53,9 @@ curl -i https://api.vide.me/file/info/?file=26ecba3b117ed974
 </pre>
 
 
-== Spring ==
+## Spring ##
 
-=== Show Spring ===
+### Show Spring ###
 
 https://api.vide.me/file/spring/?spring=JulianoFerreira
 
@@ -78,7 +63,7 @@ https://api.vide.me/file/spring/?spring=JulianoFerreira
 curl -i https://api.vide.me/file/spring/?spring=JulianoFerreira
 </pre>
 
-=== TODO Show property Spring (*Beta*) ===
+### TODO Show property Spring (*BETA*) ###
 
 https://api.vide.me/file/spring/info/?spring=JulianoFerreira
 
@@ -86,8 +71,7 @@ https://api.vide.me/file/spring/info/?spring=JulianoFerreira
 curl -i https://api.vide.me/file/spring/info/?spring=JulianoFerreira
 </pre>
 
-=== Show property List of Spring ===
-
+### Show property List of Spring ###
 
 https://api.vide.me/file/spring/info/?spring=JulianoFerreira&list=beach%20volleyball
 
@@ -98,7 +82,7 @@ curl -i \
 &list=beach%20volleyball"
 </pre>
 
-=== Make a shared user file ===
+### Make a shared user file ###
 
 https://api.vide.me/file/share/?file=26ecba3b117ed974&list=beach%20volleyball
 
@@ -111,7 +95,7 @@ curl -i -X POST \
 
 </pre>
 
-=== Make a no shared user file ===
+### Make a no shared user file ###
 
 https://api.vide.me/file/noshare/?file=26ecba3b117ed974
 
@@ -121,10 +105,9 @@ curl -i -X POST \
 https://api.vide.me/file/noshare/?file=26ecba3b117ed974
 </pre>
 
+## Deleting files ##
 
-== Deleting files ==
-
-=== Delete own file ===
+### Delete own file ###
 
 https://api.vide.me/file/delfile/?file=26eсba3b117ed974
 
@@ -134,7 +117,7 @@ curl -i -X POST \
 https://api.vide.me/file/delfile/?file=26eсba3b117ed974
 </pre>
 
-=== Delete the file from your inbox ===
+### Delete the file from your inbox ###
 
 https://api.vide.me/file/delinbox/?file=26eсba3b117ed974
 
@@ -144,7 +127,7 @@ curl -i -X POST \
 https://api.vide.me/file/delinbox/?file=26eсba3b117ed974
 </pre>
 
-=== Deleting your sent file ===
+### Deleting your sent file ###
 
 https://api.vide.me/file/delsent/?file=26eсba3b117ed974
 
@@ -154,14 +137,13 @@ curl -i -X POST \
 https://api.vide.me/file/delsent/?file=26eсba3b117ed974
 </pre>
 
-
-== Resend a file ==
+## Resend a file ##
 
 https://api.vide.me/file/resend/
 
-=== Show public files ===
+### Show public files ###
 
-=== Show new public files ===
+### Show new public files ###
 
 https://api.vide.me/file/shownew/
 
@@ -171,9 +153,9 @@ curl -i https://api.vide.me/file/shownew/\
 &skip=2
 </pre>
 
-=== Show related public files ===
+=== Show related public files (BETA) ===
 
-https://api.vide.me/file/shownext/
+https://api.vide.me/file/shownext/?limit=4&skip=2&file=26eсba3b117ed974&prevfile=71ebfb578df915d1
 
 <pre>
 curl -i https://api.vide.me/file/shownext/\
@@ -183,7 +165,7 @@ curl -i https://api.vide.me/file/shownext/\
 &prevfile=71ebfb578df915d1
 </pre>
 
-=== Show popular public files ===
+### Show popular public files ###
 
 https://api.vide.me/file/showpop/
 
