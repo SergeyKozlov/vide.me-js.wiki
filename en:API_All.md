@@ -63,6 +63,14 @@ https://api.vide.me/file/spring/?spring=JulianoFerreira
 curl -i https://api.vide.me/file/spring/?spring=JulianoFerreira
 </pre>
 
+### Show List of Spring ###
+
+https://api.vide.me/file/spring/showlist/?spring=JulianoFerreira
+
+<pre>
+curl -i https://api.vide.me/file/spring/showlist/?spring=JulianoFerreira
+</pre>
+
 ### TODO Show property Spring (*BETA*) ###
 
 https://api.vide.me/file/spring/info/?spring=JulianoFerreira
